@@ -1,16 +1,19 @@
-## Hi there 👋
+Markdown
 
-<!--
-**moldoandrei2005/moldoandrei2005** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Andrei Moldoveanu 👋
 
-Here are some ideas to get you started:
+I am a Mathematics undergraduate student at the University of Bucharest, driven by a deep interest in the intersection of pure mathematics, computing, and data.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🎓 Academic Highlights
+- **Year 1 GPA:** 10.00 / 10
+- **Year 2 GPA:** 9.31 / 10
+- **Core Focus:** 10/10 score in all core Mathematical Analysis and Probability Theory
+
+## 🛠️ Tech Stack & Tools
+- **Languages:** Python
+- **Mathematical Tools:** LaTeX
+- **Fields of Interest:** Mathematical Modelling, Data Science, Machine Learning, Stochastic Modeling, Quantitative Analysis
+
+## 📈 Connect with me
+- www.linkedin.com/in/andrei-moldoveanu-44aaab38
+- Email: moldoandrei4@gmail.com
