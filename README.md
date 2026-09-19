@@ -12,7 +12,7 @@ I am a Mathematics undergraduate student at the University of Bucharest, driven 
 ## 🛠️ Tech Stack & Tools
 - **Languages:** Python
 - **Mathematical Tools:** LaTeX
-- **Fields of Interest:** Mathematical Modelling, Data Science, Machine Learning, Stochastic Modeling, Quantitative Analysis
+- **Fields of Interest:** Analysis, Probability theory, Mathematical Modelling, Data Science, Machine Learning, Stochastic Modeling, Quantitative Analysis
 
 ## 📈 Connect with me
 - www.linkedin.com/in/andrei-moldoveanu-44aaab38
