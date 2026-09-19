@@ -7,7 +7,7 @@ I am a Mathematics undergraduate student at the University of Bucharest, driven 
 ## 🎓 Academic Highlights
 - **Year 1 GPA:** 10.00 / 10
 - **Year 2 GPA:** 9.88 / 10
-- **Core Focus:** 10/10 score in all core Mathematical Analysis and Probability Theory
+- **Merit scholarship recipient**
 
 ## 🛠️ Tech Stack & Tools
 - **Languages:** Python
